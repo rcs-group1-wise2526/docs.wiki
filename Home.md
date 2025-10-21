@@ -1,6 +1,7 @@
 # 🧭 Project Workflow – RCS Group 1 (WiSe 2025/26)
 
-Welcome to our team Wiki!  
+Welcome to our team Wiki!
+
 This Wiki explains how we collaborate, communicate, and manage our work throughout the project lifecycle.
 ---
 
