@@ -3,7 +3,7 @@
 Welcome to our team Wiki!
 
 This Wiki explains how we collaborate, communicate, and manage our work throughout the project lifecycle.
----
+
 
 ## 🧩 Overview
 
