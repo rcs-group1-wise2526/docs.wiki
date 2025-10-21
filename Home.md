@@ -64,7 +64,7 @@ Once consensus is reached, the maintainer:
 - Open a **Draft Pull Request (PR)** early to make progress visible.  
 - When finished, click **Ready for review**.
 
-👉 Detailed steps and Git commands: **[Branch-Creation-Guide](Branch-Creation-Guide)**
+👉 Detailed steps and Git commands: **[Branch-Creation-Guide](Branch‐Creation‐Guide)**
 
 ---
 
