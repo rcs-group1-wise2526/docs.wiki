@@ -1,8 +1,7 @@
 # 🧭 Project Workflow – RCS Group 1 (WiSe 2025/26)
 
 Welcome to our team Wiki!  
-This page explains the **complete workflow** for managing discussions, tasks, and code in our GitHub organization.
-
+This Wiki explains how we collaborate, communicate, and manage our work throughout the project lifecycle.
 ---
 
 ## 🧩 Overview
