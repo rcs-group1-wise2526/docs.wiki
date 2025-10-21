@@ -78,12 +78,4 @@ Once consensus is reached, the maintainer:
 
 **Why:** This prevents diverging commits, frequent merge conflicts, and accidental overwrites, and keeps history clean and auditable.
 
----
-
-## 📚 Reference Pages
-
-- **[Branch-Creation-Guide](Branch-Creation-Guide)** — Create, switch, and sync branches safely  
-- **[Discussion-Template](Discussion-Template)** — Template for proposing ideas/methods  
-- **[PR-Review-Checklist](PR-Review-Checklist)** — What to check before approving  
-- **[Project-Board-Setup](Project-Board-Setup)** — Backlog fields, statuses, estimates
 
