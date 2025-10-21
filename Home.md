@@ -38,7 +38,7 @@ This ensures every step is **visible, reviewed, and reproducible**.
 
 Once consensus is reached, the maintainer:
 1. Summarizes decisions in the discussion  
-2. Converts results into **backlog items (a planned task awaiting implementation)**  
+2. Converts results into [**backlog items (a planned task awaiting implementation)**](https://github.com/rcs-group1-wise2526/docs/blob/main/images/backlog_mark.png) 
 3. Assigns tasks to members in the [**Project board**](https://github.com/orgs/rcs-group1-wise2526/projects/1)
 
 ---
