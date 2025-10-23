@@ -15,8 +15,6 @@ All teamwork follows a simple, repeatable process:
 4. 🧱 **Open a Draft PR** – Share progress and get feedback  
 5. ✅ **Review and Merge** – Integrate changes and mark as done
 
-![Workflow Overview]()
-
 This ensures every step is **visible, reviewed, and reproducible**.
 
 ---
@@ -78,4 +76,42 @@ Once consensus is reached, the maintainer:
 
 **Why:** This prevents diverging commits, frequent merge conflicts, and accidental overwrites, and keeps history clean and auditable.
 
+## Tips
 
+### How to View Your Assigned Tasks
+
+#### Method 1: GitHub Issues Dashboard (Recommended)
+
+1. **Go to the Issues Dashboard**
+   - Visit: https://github.com/issues/assigned
+   - Or click on your profile icon → [**"Your issues"** in the dropdown menu](https://github.com/rcs-group1-wise2526/docs/blob/main/images/check_task.png)
+   
+2. **View Your Assignments**
+   - You'll see all backlogs assigned to you
+
+#### Method 2: GitHub Projects Board
+
+1. **Access the [Project Board](https://github.com/rcs-group1-wise2526/docs/blob/main/images/check_my_task.png)**
+
+2. **Filter by Assignee**
+   - Use the filter option to show only items assigned to you
+   - Check the **"Todo"** and **"In Progress"** columns
+
+### Getting Notifications
+
+To ensure you receive notifications when assigned to tasks:
+
+1. **Watch the Repository**
+   - Go to the repository page
+   - Click **"Watch"** → Select **"All Activity"** or **"Participating and @mentions"**
+
+2. **Enable Email Notifications**
+   - Go to: https://github.com/settings/notifications
+   - Ensure **"Participating, @mentions and custom"** is enabled for both:
+     - ✅ on GitHub
+     - ✅ Email
+   - Verify your email address is confirmed
+3. Monitor the Slack Channel
+   - Regularly check the #project-updates channel in Slack
+   - Project assignments and important updates will be posted there
+   - Enable Slack notifications to stay informed
