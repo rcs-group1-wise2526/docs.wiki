@@ -76,14 +76,14 @@ Detailed steps and Git commands: **[Branch-Creation-Guide](Branch‐Creation‐G
 
 1. **Go to the Issues Dashboard**
    - Visit: https://github.com/issues/assigned
-   - Or click on your profile icon → [**"Your issues"** in the dropdown menu](https://github.com/rcs-group1-wise2526/docs/blob/main/images/check_task.png)
+   - Or click on your profile icon → [**"Your issues"** in the dropdown menu](https://github.com/rcs-group1-wise2526/docs/blob/main/Workflow/images/check_task.png)
    
 2. **View Your Assignments**
    - You'll see all backlogs assigned to you
 
 #### Method 2: GitHub Projects Board
 
-1. **Access the [Project Board](https://github.com/rcs-group1-wise2526/docs/blob/main/images/check_my_task.png)**
+1. **Access the [Project Board](https://github.com/rcs-group1-wise2526/docs/blob/main/Workflow/images/check_my_task.png)**
 
 2. **Filter by Assignee**
    - Use the filter option to show only items assigned to you
