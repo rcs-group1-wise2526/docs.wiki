@@ -17,8 +17,6 @@ All teamwork follows a simple, repeatable process:
 
 This ensures every step is **visible, reviewed, and reproducible**.
 
----
-
 ## Step-by-Step Workflow
 
 ### Propose Ideas
