@@ -58,7 +58,7 @@ Once consensus is reached, the maintainer:
 
 Detailed steps and Git commands: **[Branch-Creation-Guide](Branch‐Creation‐Guide)**
 
-### 4️⃣ Review and Merge
+### Review and Merge
 
 > *Every change must go through review.*
 
