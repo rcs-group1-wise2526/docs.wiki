@@ -42,11 +42,11 @@ Once consensus is reached, the maintainer:
 > *Each decision becomes a structured task.*
 
 - Create one **Backlog** per subtask (title, description, estimate, assignee).  
-- The Backlog is tracked in the **Project board**.
+- The Backlog is tracked in the [**Project board**](https://github.com/orgs/rcs-group1-wise2526/projects/1).
 
 **Example:**  
-- `#12 – Write Introduction (2 pts)` → @Alice  
-- `#13 – Analyze Results (3 pts)` → @Lu
+- `#12 – Write Introduction` → @Alice  
+- `#13 – Analyze Results` → @Lu
 
 ### Start Working (Branch & Draft PR)
 
