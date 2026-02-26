@@ -36,10 +36,8 @@ This ensures every step is **visible, reviewed, and reproducible**.
 
 Once consensus is reached, the maintainer:
 1. Summarizes decisions in the discussion  
-2. Converts results into [**backlog items (a planned task awaiting implementation)**](https://github.com/rcs-group1-wise2526/docs/blob/main/images/backlog_mark.png) 
+2. Converts results into [**backlog items (a planned task awaiting implementation)**](https://github.com/rcs-group1-wise2526/docs/blob/main/Workflow/images/backlog_mark.png) 
 3. Assigns tasks to members in the [**Project board**](https://github.com/orgs/rcs-group1-wise2526/projects/1)
-
----
 
 ### 2️⃣ Convert Discussion → Backlog Item(maintainers only)
 
@@ -52,8 +50,6 @@ Once consensus is reached, the maintainer:
 - `#12 – Write Introduction (2 pts)` → @Alice  
 - `#13 – Analyze Results (3 pts)` → @Lu
 
----
-
 ### 3️⃣ Start Working (Branch & Draft PR)
 
 > *Each backlog item should have its own branch.*
@@ -63,8 +59,6 @@ Once consensus is reached, the maintainer:
 - When finished, click **Ready for review**.
 
 👉 Detailed steps and Git commands: **[Branch-Creation-Guide](Branch‐Creation‐Guide)**
-
----
 
 ### 4️⃣ Review and Merge
 
