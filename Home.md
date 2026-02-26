@@ -5,21 +5,21 @@ Welcome to our team Wiki!
 This Wiki explains how we collaborate, communicate, and manage our work throughout the project lifecycle.
 
 
-## 🧩 Overview
+## Overview
 
 All teamwork follows a simple, repeatable process:
 
-1. 🗣️ **Start a Discussion** – Plan ideas together  
-2. 🧾 **Convert into Backlog Items** – Create clear tasks(maintainers only)
-3. 🌿 **Work in a Branch** – Develop safely and transparently  
-4. 🧱 **Open a Draft PR** – Share progress and get feedback  
-5. ✅ **Review and Merge** – Integrate changes and mark as done
+1. **Start a Discussion** – Plan ideas together  
+2. **Convert into Backlog Items** – Create clear tasks(maintainers only)
+3. **Work in a Branch** – Develop safely and transparently  
+4. **Open a Draft PR** – Share progress and get feedback  
+5. **Review and Merge** – Integrate changes and mark as done
 
 This ensures every step is **visible, reviewed, and reproducible**.
 
 ---
 
-## ⚙️ Step-by-Step Workflow
+## Step-by-Step Workflow
 
 ### 1️⃣ Propose Ideas
 
@@ -102,8 +102,8 @@ To ensure you receive notifications when assigned to tasks:
 2. **Enable Email Notifications**
    - Go to: https://github.com/settings/notifications
    - Ensure **"Participating, @mentions and custom"** is enabled for both:
-     - ✅ on GitHub
-     - ✅ Email
+     - on GitHub
+     - Email
    - Verify your email address is confirmed
 3. Monitor the Slack Channel
    - Regularly check the #project-updates channel in Slack
